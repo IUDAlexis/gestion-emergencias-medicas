@@ -1,0 +1,21 @@
+# Build outputs
+/target/
+**/out/
+*.class
+
+# IDE/editor
+/.idea/
+*.iml
+.vscode/
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Temporary
+*.log
+*.tmp
+*.stackdump
+
+# Python tools
+tools/
